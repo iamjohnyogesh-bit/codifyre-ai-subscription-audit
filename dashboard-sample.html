@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>Codifyre AI - Subscription Audit</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--fg:#e6edf3;--mut:#8b949e;--acc:#58a6ff;--bad:#f85149;--warn:#d29922;--ok:#3fb950;--bd:#30363d}
+body.light{--bg:#f6f8fa;--card:#fff;--fg:#1f2328;--mut:#59636e;--acc:#0969da;--bad:#cf222e;--warn:#9a6700;--ok:#1a7f37;--bd:#d0d7de}
+*{box-sizing:border-box}body{margin:0;font:14px system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;border-bottom:1px solid var(--bd)}
+h1{font-size:18px;margin:0}h2{font-size:13px;margin:0 0 12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em}
+button{background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:6px 12px;cursor:pointer}
+main{padding:24px 28px;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(380px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:18px}.wide{grid-column:1/-1}
+.kpis{grid-column:1/-1;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.kpi b{display:block;font-size:24px;margin-top:4px}.muted{color:var(--mut)}
+.col{display:flex;align-items:flex-end;gap:14px;height:190px;padding-top:10px}
+.col div{flex:1;text-align:center;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.col i{display:block;border-radius:4px 4px 0 0;background:var(--acc)}.col .o i{background:var(--warn)}.col .r i{background:var(--bad)}
+.col small{color:var(--mut)}
+table{width:100%;border-collapse:collapse}td,th{padding:6px 6px;border-bottom:1px solid var(--bd);text-align:left;white-space:nowrap}
+td.n,th.n{text-align:right}.bad{color:var(--bad)}.warn{color:var(--warn)}
+.scroll{overflow-x:auto}footer{padding:18px 28px;color:var(--mut)}
+
+.pill{padding:2px 8px;border-radius:10px;font-size:12px;border:1px solid var(--bd);margin-right:4px}
+.f-price_increase,.f-overdue{color:var(--warn)}.f-duplicate_charge{color:var(--bad)}.f-stopped{color:var(--mut)}
+.bar{display:flex;align-items:center;gap:10px;margin:6px 0}.bar span{width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar div{flex:1;background:var(--bd);border-radius:4px;height:14px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+.bar b{width:80px;text-align:right}
+</style></head><body>
+<header><h1>Codifyre AI &middot; Subscription Audit <span class="muted">as of 2026-11-30</span></h1><button id="theme-toggle" type="button">Light</button></header>
+<main><section class="kpis"><div class='card kpi'><span class='muted'>Per month</span><b>$323.70</b></div><div class='card kpi'><span class='muted'>Per year</span><b>$3,884.48</b></div><div class='card kpi'><span class='muted'>Active</span><b>10</b></div><div class='card kpi'><span class='muted'>Stopped</span><b>2</b></div><div class='card kpi'><span class='muted'>Price increases</span><b>2</b></div><div class='card kpi'><span class='muted'>Duplicates</span><b>1</b></div></section>
+<section class="card"><h2>Yearly cost, top active</h2><div class='bar'><span>COMCAST CABLE COMM</span><div><i style='width:100%'></i></div><b>$1,079.88</b></div><div class='bar'><span>STATE FARM INSURANCE</span><div><i style='width:78%'></i></div><b>$849.60</b></div><div class='bar'><span>ADOBE CREATIVE CLOUD</span><div><i style='width:66%'></i></div><b>$719.88</b></div><div class='bar'><span>BLUE BOTTLE MEMBERSHIP</span><div><i style='width:43%'></i></div><b>$469.62</b></div><div class='bar'><span>HULU</span><div><i style='width:19%'></i></div><b>$215.88</b></div><div class='bar'><span>NETFLIX</span><div><i style='width:19%'></i></div><b>$215.88</b></div><div class='bar'><span>SPOTIFY USA</span><div><i style='width:13%'></i></div><b>$143.88</b></div><div class='bar'><span>AMAZON PRIME MEMBERSHIP</span><div><i style='width:12%'></i></div><b>$139.00</b></div><div class='bar'><span>ICLOUD STORAGE APPLE</span><div><i style='width:3%'></i></div><b>$35.88</b></div><div class='bar'><span>DOMAIN RENEWAL NAMECHEAP</span><div><i style='width:1%'></i></div><b>$14.98</b></div></section>
+<section class="card"><h2>Next 14 days</h2><table><tr><th>Date</th><th>Merchant</th><th class="n">Amount</th></tr><tr><td>2026-12-03</td><td>NETFLIX</td><td class='n'>$17.99</td></tr><tr><td>2026-12-05</td><td>BLUE BOTTLE MEMBERSHIP</td><td class='n'>$9.00</td></tr><tr><td>2026-12-08</td><td>SPOTIFY USA</td><td class='n'>$11.99</td></tr><tr><td>2026-12-13</td><td>ADOBE CREATIVE CLOUD</td><td class='n'>$59.99</td></tr></table></section>
+<section class="card wide"><h2>All subscriptions</h2><div class="scroll"><table><tr><th>Merchant</th><th>Cadence</th><th class="n">Last charge</th><th class="n">Per year</th><th>Last</th><th>Next expected</th><th>Flags</th></tr><tr><td>COMCAST CABLE COMM</td><td>monthly</td><td class='n'>$89.99</td><td class='n'>$1,079.88</td><td>2026-11-26</td><td>2026-12-26</td><td></td></tr><tr><td>STATE FARM INSURANCE</td><td>quarterly</td><td class='n'>$212.40</td><td class='n'>$849.60</td><td>2026-08-01</td><td>2026-10-31</td><td><span class='pill f-overdue'>overdue</span></td></tr><tr><td>ADOBE CREATIVE CLOUD</td><td>monthly</td><td class='n'>$59.99</td><td class='n'>$719.88</td><td>2026-11-13</td><td>2026-12-13</td><td><span class='pill f-price_increase'>price increase</span></td></tr><tr><td>BLUE BOTTLE MEMBERSHIP</td><td>weekly</td><td class='n'>$9.00</td><td class='n'>$469.62</td><td>2026-11-28</td><td>2026-12-05</td><td></td></tr><tr><td>HULU</td><td>monthly</td><td class='n'>$17.99</td><td class='n'>$215.88</td><td>2026-11-20</td><td>2026-12-20</td><td><span class='pill f-duplicate_charge'>duplicate charge</span></td></tr><tr><td>NETFLIX</td><td>monthly</td><td class='n'>$17.99</td><td class='n'>$215.88</td><td>2026-11-03</td><td>2026-12-03</td><td><span class='pill f-price_increase'>price increase</span></td></tr><tr><td>SPOTIFY USA</td><td>monthly</td><td class='n'>$11.99</td><td class='n'>$143.88</td><td>2026-11-08</td><td>2026-12-08</td><td></td></tr><tr><td>AMAZON PRIME MEMBERSHIP</td><td>yearly</td><td class='n'>$139.00</td><td class='n'>$139.00</td><td>2026-03-14</td><td>2027-03-14</td><td></td></tr><tr><td>ICLOUD STORAGE APPLE</td><td>monthly</td><td class='n'>$2.99</td><td class='n'>$35.88</td><td>2026-11-15</td><td>2026-12-15</td><td></td></tr><tr><td>DOMAIN RENEWAL NAMECHEAP</td><td>yearly</td><td class='n'>$14.98</td><td class='n'>$14.98</td><td>2026-07-14</td><td>2027-07-14</td><td></td></tr><tr><td>PLANET FITNESS</td><td>monthly</td><td class='n'>$24.99</td><td class='n'>$299.88</td><td>2026-08-01</td><td></td><td><span class='pill f-stopped'>stopped</span></td></tr><tr><td>NYT DIGITAL</td><td>monthly</td><td class='n'>$17.00</td><td class='n'>$204.00</td><td>2026-09-09</td><td></td><td><span class='pill f-stopped'>stopped</span></td></tr></table></div></section>
+</main><footer>Generated by Codifyre AI Subscription Audit. Synthetic sample data.</footer>
+<script>
+const b=document.body,t=document.getElementById('theme-toggle');
+function get(){try{return localStorage.getItem('codifyre-theme')}catch(e){return null}}
+function put(v){try{localStorage.setItem('codifyre-theme',v)}catch(e){}}
+function lbl(){t.textContent=b.classList.contains('light')?'\u263E Dark':'\u2600 Light'}
+if(get()==='light')b.classList.add('light');
+lbl();
+t.addEventListener('click',function(){b.classList.toggle('light');put(b.classList.contains('light')?'light':'dark');lbl()});
+</script></body></html>
